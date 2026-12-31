@@ -1,7 +1,13 @@
 {
-  "checkedAt": "2026-12-30T23:37:05.225185+00:00",
+  "checkedAt": "2026-12-31T06:20:53.592412+00:00",
   "feed": "Google News RSS",
   "stories": [
+    {
+      "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mSkFrYUt4UVBSVzBqSE5YaDhXQ2lfTFRKelE2VmJWM3VKdFpoVmV1MV9ITGRra1dQU1RIWnRjeDNIeHA2bVpFQmUtWDZPOGNOWTVZNlZKbkJDajA?oc=5",
+      "source": "BBC",
+      "publishedAt": "2026-12-31T01:57:48+00:00"
+    },
     {
       "title": "James Acaster reveals moment he was \"gutted\" didn't get shown on Celebrity Traitors",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHhGV3dkQW11STc1RC1GZFkzcmI1QkxTSGNvYW1OVnE4Y1lQcGNiNWEtdEg2ZFZRUnZMU0VvZ0Y5V3E4bzRLZXNuSmdrYWlfc2tBbGY1aVRQVEoxWWhvUEhSLVhXeFFIcnFrT2o0ZnF4S0tXWTB5YnBoZVp6a09QbzhDM1g3aXJpTU9pX1lNSkVsaEFnQWhjZHNEaw?oc=5",
@@ -19,12 +25,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZXlDQXpnbGg5R0ZvOUdvVGNsczVjTkdzRlZuOUt5bHg4bkJqLVkzWTFnTlJwaFNwNHdMRXVaMXJrWW5iSV9sSVFSLWhrbkZmUndfd2s0aEpKRjgxc2FwcXJXVzNMTUk1ZzlFN211UHdtQnhvcHo0SHN1NjVPNUNuWnhmODFOZ0lhblpxV0lkaDN5aEhKbTZ6QVUyRDVPd1MzOC1PeU9ha1hNWExxQk9sc2RrNmtzTUhtNWY4cVRvRFQyUQ?oc=5",
       "source": "The Independent",
       "publishedAt": "2026-12-09T08:00:00+00:00"
-    },
-    {
-      "title": "Interactive Celebrity Traitors mural draws crowds in Manchester’s Northern Quarter",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2pYal9sbVl0UzJZTnZiM09rYzE2X2NGS24yMkZlakhVQndjZmtaZFY2dUxBTzBOSUhGR1phcjhqa2RVVk9xLW51eFpXazJRRXJ2WTB1djBxRDNzOTR1SWZJanJoNWlOZzNPb1ZNc1JkVFZmRVRQazZYTDlMclZ0NnpuZFlMazhUSDRZcjNJWQ?oc=5",
-      "source": "BBC",
-      "publishedAt": "2026-12-01T08:00:00+00:00"
     }
   ]
 }
